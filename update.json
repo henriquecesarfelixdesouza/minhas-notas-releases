@@ -1,0 +1,15 @@
+{
+  "android": {
+    "version": "4.5",
+    "versionCode": 36,
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.5.apk",
+    "sha256": "85bc2ddd5dc1c9dacbd34d1fedfe63d078a2a328b2c3fdb9f177726b6a970caa",
+    "notes": "Atualização automática: o aplicativo avisa quando há versão nova e só instala com sua confirmação."
+  },
+  "windows": {
+    "version": "1.2.7",
+    "sha256": "3109ed13831fd20c655485a7f80dddb8dbd4a3ec2793498d86b20e627c585102",
+    "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
+    "notes": "Atualização automática: o aplicativo avisa quando há versão nova. Nesta versão, o instalador do Windows ainda é baixado manualmente pelo link."
+  }
+}
