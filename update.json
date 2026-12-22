@@ -1,1 +1,16 @@
-{"android":{"notes":"Etiquetas no menu ⋮ do cartão, várias na mesma nota.\nNota criada dentro de uma etiqueta já nasce com ela.\nFixadas separadas das outras, como no Keep.","sha256":"e4fcc9bded132573a33bc0360ded4f716c54f72594ec35188283f03049043518","url":"https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.10.apk","version":"4.10","versionCode":41},"windows":{"manualUrl":"https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk","notes":"Etiquetas no menu ⋮ do cartão, várias na mesma nota.\nNota criada dentro de uma etiqueta já nasce com ela.\nFixadas separadas das outras, como no Keep.","sha256":"5c90fa08bd0164e2e0981e8f1d7b9fc37e5a314f1e5007e5b71ca10ea9db2428","url":"https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.3/minhas-notas-windows-1.3.3-instalador.exe","version":"1.3.3"}}
+{
+  "android": {
+    "notes": "Etiquetas no menu ⋮ do cartão, várias na mesma nota.\nNota criada dentro de uma etiqueta já nasce com ela.\nFixadas separadas das outras, como no Keep.",
+    "sha256": "e4fcc9bded132573a33bc0360ded4f716c54f72594ec35188283f03049043518",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.10.apk",
+    "version": "4.10",
+    "versionCode": 41
+  },
+  "windows": {
+    "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
+    "notes": "Botão direito dentro da nota abre Recortar, Copiar, Colar e Selecionar tudo.\nNota somente leitura mostra só Copiar e Selecionar tudo; senha nunca oferece copiar.",
+    "sha256": "1c37d51e370758b3b2d7e123c2102c3a310a9913ed4a6dc1bdabebe1e9b13b09",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.5/minhas-notas-windows-1.3.5-instalador.exe",
+    "version": "1.3.5"
+  }
+}
