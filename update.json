@@ -7,9 +7,10 @@
     "notes": "Resumo da atualização no aviso antes de baixar.\nDepois de instalar, o aplicativo mostra as novidades uma vez.\nDá para reler em Configurações → Atualizações."
   },
   "windows": {
-    "version": "1.3.0",
-    "sha256": "97707269675967960032565814e39aaf17cb82b6d9258af33764b3f974aca59a",
+    "version": "1.3.1",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.1/minhas-notas-windows-1.3.1-instalador.exe",
+    "sha256": "43e2264b909d96f69890dbdf382856551abf0690e8ee4a25ffd3667a50f18abb",
     "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
-    "notes": "Resumo da atualização no aviso antes de baixar.\nDepois de instalar, o aplicativo mostra as novidades uma vez.\nDá para reler em Configurações → Atualizações. O instalador ainda é baixado manualmente pelo link."
+    "notes": "Login com o Google automático: os campos de Client ID e Client secret saíram das configurações.\nA atualização do Windows agora baixa o instalador direto dentro do aplicativo e só executa depois da sua confirmação.\nSe o download direto falhar, a página de download de reserva continua disponível."
   }
 }
