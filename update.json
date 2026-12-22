@@ -1,1 +1,15 @@
-{"android":{"notes":"Aviso de nota compartilhada nova, salvar enquanto digita com mescla de alterações e presença de quem está editando.","sha256":"95ca056ca708b57f574093e722b0a4185c66a2f3131e2ee1812104db67b251a6","url":"https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.6.apk","version":"4.6","versionCode":37},"windows":{"manualUrl":"https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk","notes":"Aviso de nota compartilhada nova, salvar enquanto digita com mescla de alterações e presença de quem está editando. O instalador do Windows ainda é baixado manualmente pelo link.","sha256":"7d35d2f35653a5795f62644405e27808adc28d3d1c1a6f6747968e9847b57939","version":"1.2.8"}}
+{
+  "android": {
+    "version": "4.7",
+    "versionCode": 38,
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.7.apk",
+    "sha256": "9e28eab7896ef6332bac5430b1be1a79c24416eb50d02a090644663a4d83d3f2",
+    "notes": "Correção da atualização: agora o aplicativo procura versão nova em toda abertura e a cada 30 minutos com ele aberto, e avisa com um banner na tela principal, sem precisar abrir Configurações. Fechar o aviso vale só para aquela abertura."
+  },
+  "windows": {
+    "version": "1.2.9",
+    "sha256": "e0506888144be5f4e10cc74af3c7ecd125a23179376e2f17e8ba34e926e5f749",
+    "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
+    "notes": "Correção da atualização: agora o aplicativo procura versão nova em toda abertura e a cada 30 minutos com ele aberto, e avisa com um banner na tela principal, sem precisar abrir Configurações. Fechar o aviso vale só para aquela abertura. O instalador do Windows ainda é baixado manualmente pelo link."
+  }
+}
