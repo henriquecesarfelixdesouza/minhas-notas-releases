@@ -1,16 +1,16 @@
 {
   "android": {
-    "notes": "Etiquetas no menu ⋮ do cartão, várias na mesma nota.\nNota criada dentro de uma etiqueta já nasce com ela.\nFixadas separadas das outras, como no Keep.",
-    "sha256": "e4fcc9bded132573a33bc0360ded4f716c54f72594ec35188283f03049043518",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.10.apk",
-    "version": "4.10",
-    "versionCode": 41
+    "notes": "Linhas e parágrafos colados do Keep com respiro maior, igual ao Keep.\nLinha em branco, listas e formatação continuam como você deixou.",
+    "sha256": "17d236ebb26e06f9627c6eef52f02db1fe0d7664b15435e23ec33aaeb99c9a86",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.11.apk",
+    "version": "4.11",
+    "versionCode": 42
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
-    "notes": "Botão direito dentro da nota abre Recortar, Copiar, Colar e Selecionar tudo.\nNota somente leitura mostra só Copiar e Selecionar tudo; senha nunca oferece copiar.",
-    "sha256": "1c37d51e370758b3b2d7e123c2102c3a310a9913ed4a6dc1bdabebe1e9b13b09",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.5/minhas-notas-windows-1.3.5-instalador.exe",
-    "version": "1.3.5"
+    "notes": "Linhas e parágrafos colados do Keep com respiro maior, igual ao Keep.\nLinha em branco, listas e formatação continuam como você deixou.",
+    "sha256": "0dbd120c7f12bae2092ae23d8db93f3efd17800fa00319dc1329ca125e655afd",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.6/minhas-notas-windows-1.3.6-instalador.exe",
+    "version": "1.3.6"
   }
 }
