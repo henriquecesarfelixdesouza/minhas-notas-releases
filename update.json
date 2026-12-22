@@ -1,16 +1,16 @@
 {
   "android": {
-    "version": "4.8",
-    "versionCode": 39,
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.8.apk",
-    "sha256": "c52cb0393167af4acdaca971ccb6242942c3ac8e87fdc4f60fc1b89117bb9ddf",
-    "notes": "Resumo da atualização no aviso antes de baixar.\nDepois de instalar, o aplicativo mostra as novidades uma vez.\nDá para reler em Configurações → Atualizações."
+    "version": "4.9",
+    "versionCode": 40,
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.9.apk",
+    "sha256": "817a56dc589fd96b919546400c0a4f1a7928a33b4822404ee46410694004d35b",
+    "notes": "Correção de segurança: nota protegida não guarda mais conteúdo em claro de compartilhamento antigo.\nCópias antigas são limpas no aparelho e na sincronização."
   },
   "windows": {
-    "version": "1.3.1",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.1/minhas-notas-windows-1.3.1-instalador.exe",
-    "sha256": "43e2264b909d96f69890dbdf382856551abf0690e8ee4a25ffd3667a50f18abb",
+    "version": "1.3.2",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.2/minhas-notas-windows-1.3.2-instalador.exe",
+    "sha256": "9e411ed755eddb2c8c2da0acb3e54d103d67924adac72ffeb3e4b5a24a38732a",
     "manualUrl": "https://drive.google.com/file/d/12j7LV0Pk2qM92NUGMRJtRNxrVrT3Vt8g/view?usp=drivesdk",
-    "notes": "Login com o Google automático: os campos de Client ID e Client secret saíram das configurações.\nA atualização do Windows agora baixa o instalador direto dentro do aplicativo e só executa depois da sua confirmação.\nSe o download direto falhar, a página de download de reserva continua disponível."
+    "notes": "Correção de segurança: a chave do cofre local nunca é sobrescrita se não decifrar.\nOs arquivos originais vão para quarentena e o aplicativo avisa, sem apagar suas notas."
   }
 }
