@@ -1,19 +1,19 @@
 {
   "android": {
-    "notes": "Etiquetas reordenáveis arrastando para cima e para baixo na tela de etiquetas; a ordem fica salva e sincroniza.\nImagem externa em nota recebida não carrega mais sozinha; o carregamento acontece só ao tocar, com aviso.",
-    "sha256": "06cf19a4fb9b2f637b34c400aeaab64d33ae0012963e1c4da355a3412f62f4a1",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.17.apk",
-    "version": "4.17",
-    "versionCode": 48,
+    "notes": "Corrigido o arrastar para reordenar etiquetas na tela de etiquetas, para cima e para baixo.",
+    "sha256": "8bd313ca621b0d689a28e11bc86e8927729a6426c320545b9fe0907c82077153",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.18.apk",
+    "version": "4.18",
+    "versionCode": 49,
     "minVersion": "4.16",
     "minVersionCode": 47
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Etiquetas reordenáveis arrastando para cima e para baixo na tela de etiquetas; a ordem fica salva e sincroniza.\nInício junto com o Windows ativado por padrão, minimizado na bandeja; a desativação nos aplicativos de inicialização do Windows passa a ser respeitada.",
-    "sha256": "6801a2469aad62107985d362a96982b99f6ca1c6a59cce8a50c6f1cb45a2de26",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.11/minhas-notas-windows-1.3.11-instalador.exe",
-    "version": "1.3.11",
+    "notes": "Corrigido o arrastar para reordenar etiquetas na tela de etiquetas, para cima e para baixo.",
+    "sha256": "cbfcff9786b19debadc06775af1d21d5c84fc240cf82dac3c2760175b6c4b7ba",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.12/minhas-notas-windows-1.3.12-instalador.exe",
+    "version": "1.3.12",
     "minVersion": "1.3.10"
   }
 }
