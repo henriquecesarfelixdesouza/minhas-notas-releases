@@ -1,16 +1,16 @@
 {
   "android": {
-    "notes": "Ajustei o espaçamento das linhas para ficar juntinho, igual ao Keep, colando texto ou apertando Enter.",
-    "sha256": "2a2246fc4ce5214ba89f3ec912e687886b7eda01dd508e809fff354be6f6f6c6",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.13.apk",
-    "version": "4.13",
-    "versionCode": 44
+    "notes": "Melhorado o desempenho ao digitar em coleções com muitas notas.\nMescla de nota compartilhada preserva linhas repetidas; aviso de quem está editando some sozinho.",
+    "sha256": "858d454b3dfffd3c19223f0a020053d0688b8c7ac0912571e19901b35751e474",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.14.apk",
+    "version": "4.14",
+    "versionCode": 45
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Ajustei o espaçamento das linhas para ficar juntinho, igual ao Keep, colando texto ou apertando Enter.",
-    "sha256": "0330dd5f95a6b27b961d4ddf83157dcffd9b16dcc5d19089b5afa8e8930f1ca6",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.8/minhas-notas-windows-1.3.8-instalador.exe",
-    "version": "1.3.8"
+    "notes": "Corrigida a saída da conta e o pedido de permissões, sempre com explicação antes do uso.\nMescla de nota compartilhada preserva linhas repetidas e chega ao mesmo resultado nos dois aparelhos.",
+    "sha256": "04731227a9cfd2620aebd0a94a9898e40827194fd1df5744227a94a64370fdc1",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.9/minhas-notas-windows-1.3.9-instalador.exe",
+    "version": "1.3.9"
   }
 }
