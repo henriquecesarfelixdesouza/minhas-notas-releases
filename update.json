@@ -1,16 +1,16 @@
 {
   "android": {
-    "notes": "Fiz um ajuste fino no espaçamento das notas.",
-    "sha256": "f8797d3123a8201db0f6615d2be76775477741602505f42e14e8925be73a70fe",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.12.apk",
-    "version": "4.12",
-    "versionCode": 43
+    "notes": "Ajustei o espaçamento das linhas para ficar juntinho, igual ao Keep, colando texto ou apertando Enter.",
+    "sha256": "2a2246fc4ce5214ba89f3ec912e687886b7eda01dd508e809fff354be6f6f6c6",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.13.apk",
+    "version": "4.13",
+    "versionCode": 44
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Agora a nota abre numa janela no meio da tela, igual ao Keep, com a lista escurecida atrás.\nTodos os ícones continuam no rodapé da nota.",
-    "sha256": "86b179358b1fef0bfa82a6766a9e59f5ce990ba8f849b57fb49a8690659d8500",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.7/minhas-notas-windows-1.3.7-instalador.exe",
-    "version": "1.3.7"
+    "notes": "Ajustei o espaçamento das linhas para ficar juntinho, igual ao Keep, colando texto ou apertando Enter.",
+    "sha256": "0330dd5f95a6b27b961d4ddf83157dcffd9b16dcc5d19089b5afa8e8930f1ca6",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.8/minhas-notas-windows-1.3.8-instalador.exe",
+    "version": "1.3.8"
   }
 }
