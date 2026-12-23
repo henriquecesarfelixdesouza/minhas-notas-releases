@@ -1,16 +1,19 @@
 {
   "android": {
-    "notes": "Corrigido o aviso de recuperação da cópia de segurança, que aparecia em toda abertura mesmo sem nada corrompido.",
-    "sha256": "6cbb9e798c916fb8f08ca918d29c9628b83920f36c94cafdabcda0554ff84f9c",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.15.apk",
-    "version": "4.15",
-    "versionCode": 46
+    "notes": "Atualização obrigatória para correções importantes, abaixo da versão mínima definida.\nAjustada a cor de links e e-mails, com leitura legível nos temas claro e escuro.",
+    "sha256": "231f701b6dc53603e603a7a0fe94ba2823d295eaa02d3958b758854a8d9ae53c",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.16.apk",
+    "version": "4.16",
+    "versionCode": 47,
+    "minVersion": "4.16",
+    "minVersionCode": 47
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Corrigida a saída da conta e o pedido de permissões, sempre com explicação antes do uso.\nMescla de nota compartilhada preserva linhas repetidas e chega ao mesmo resultado nos dois aparelhos.",
-    "sha256": "04731227a9cfd2620aebd0a94a9898e40827194fd1df5744227a94a64370fdc1",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.9/minhas-notas-windows-1.3.9-instalador.exe",
-    "version": "1.3.9"
+    "notes": "Sincronização mantida com a janela sem foco ou minimizada, a cada 1 minuto.\nAtualização obrigatória para correções importantes, abaixo da versão mínima definida.\nAjustada a cor de links e e-mails, com leitura legível nos temas claro e escuro.",
+    "sha256": "44e2ce45f58d89fd901693f3360322d6ce6db1a86a305d21304d2442aed18262",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.10/minhas-notas-windows-1.3.10-instalador.exe",
+    "version": "1.3.10",
+    "minVersion": "1.3.10"
   }
 }
