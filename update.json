@@ -1,19 +1,19 @@
 {
   "android": {
-    "notes": "Adicionado o efeito de segurar e arrastar etiquetas, com a etiqueta flutuando sobre a lista.\nCorrigida a troca de conta sem mistura de notas e a limpeza de arquivos compartilhados duplicados.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "1cf76b34034fdc255aee4c0ad3690aba0748c5d1f9879542a219bc9505e28432",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.19.apk",
-    "version": "4.19",
-    "versionCode": 50,
-    "minVersion": "4.19",
-    "minVersionCode": 50
+    "notes": "Corrigido o arrastar etiquetas para baixo e para cima em Editar etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "9458b388842ed763dcc8f1c47b2a56b882a248556e168e7c8468f76ede8d66dd",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.20.apk",
+    "version": "4.20",
+    "versionCode": 51,
+    "minVersion": "4.20",
+    "minVersionCode": 51
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Adicionado o efeito de segurar e arrastar etiquetas, com a etiqueta flutuando sobre a lista.\nCorrigida a troca de conta sem mistura de notas e a limpeza de arquivos compartilhados duplicados.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "7a7090876e76558064c7da9ac99262ccf9f064ed54a6adf9f3b39e6fc5658779",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.13/minhas-notas-windows-1.3.13-instalador.exe",
-    "version": "1.3.13",
-    "minVersion": "1.3.13"
+    "notes": "Corrigido o arrastar etiquetas para baixo e para cima em Editar etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "7521002b83004b4568342fc141af6cc2a445027d673df3ce2a2dd521333ec681",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.14/minhas-notas-windows-1.3.14-instalador.exe",
+    "version": "1.3.14",
+    "minVersion": "1.3.14"
   }
 }
