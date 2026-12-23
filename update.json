@@ -1,19 +1,19 @@
 {
   "android": {
-    "notes": "Atualização obrigatória para correções importantes, abaixo da versão mínima definida.\nAjustada a cor de links e e-mails, com leitura legível nos temas claro e escuro.",
-    "sha256": "231f701b6dc53603e603a7a0fe94ba2823d295eaa02d3958b758854a8d9ae53c",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.16.apk",
-    "version": "4.16",
-    "versionCode": 47,
+    "notes": "Etiquetas reordenáveis arrastando para cima e para baixo na tela de etiquetas; a ordem fica salva e sincroniza.\nImagem externa em nota recebida não carrega mais sozinha; o carregamento acontece só ao tocar, com aviso.",
+    "sha256": "06cf19a4fb9b2f637b34c400aeaab64d33ae0012963e1c4da355a3412f62f4a1",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.17.apk",
+    "version": "4.17",
+    "versionCode": 48,
     "minVersion": "4.16",
     "minVersionCode": 47
   },
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Sincronização mantida com a janela sem foco ou minimizada, a cada 1 minuto.\nAtualização obrigatória para correções importantes, abaixo da versão mínima definida.\nAjustada a cor de links e e-mails, com leitura legível nos temas claro e escuro.",
-    "sha256": "44e2ce45f58d89fd901693f3360322d6ce6db1a86a305d21304d2442aed18262",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.10/minhas-notas-windows-1.3.10-instalador.exe",
-    "version": "1.3.10",
+    "notes": "Etiquetas reordenáveis arrastando para cima e para baixo na tela de etiquetas; a ordem fica salva e sincroniza.\nInício junto com o Windows ativado por padrão, minimizado na bandeja; a desativação nos aplicativos de inicialização do Windows passa a ser respeitada.",
+    "sha256": "6801a2469aad62107985d362a96982b99f6ca1c6a59cce8a50c6f1cb45a2de26",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.11/minhas-notas-windows-1.3.11-instalador.exe",
+    "version": "1.3.11",
     "minVersion": "1.3.10"
   }
 }
