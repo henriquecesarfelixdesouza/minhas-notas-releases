@@ -1,19 +1,20 @@
 {
   "android": {
-    "notes": "Corrigido o arrastar etiquetas para baixo e para cima em Editar etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "9458b388842ed763dcc8f1c47b2a56b882a248556e168e7c8468f76ede8d66dd",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.20.apk",
-    "version": "4.20",
-    "versionCode": 51,
-    "minVersion": "4.20",
-    "minVersionCode": 51
+    "minVersion": "4.21",
+    "minVersionCode": 52,
+    "notes": "Adicionada a verificação de assinatura das atualizações.\nCorrigido o salvamento simultâneo de nota compartilhada.\nCorrigidas datas futuras absurdas em exclusões e etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "8976c17fdaf4b37120ceb8fa6f0461d72c3db4d12c1419228c3bb9eb9d57e23f",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.21.apk",
+    "version": "4.21",
+    "versionCode": 52
   },
+  "signature": "6O2XeV8WNVtVKD0BpRhmZOVY0qGmxq0J5HQzzg+ydUoumKtX5nN4HtYYRuvadItf1IgUbzwx3x9aAHJX7+pdAA==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "notes": "Corrigido o arrastar etiquetas para baixo e para cima em Editar etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "7521002b83004b4568342fc141af6cc2a445027d673df3ce2a2dd521333ec681",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.14/minhas-notas-windows-1.3.14-instalador.exe",
-    "version": "1.3.14",
-    "minVersion": "1.3.14"
+    "minVersion": "1.3.15",
+    "notes": "Adicionada a verificação de assinatura das atualizações.\nCorrigida a perda de edição em nota protegida ao fechar rápido.\nCorrigido o salvamento simultâneo de nota compartilhada.\nCorrigidas datas futuras absurdas em exclusões e etiquetas.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "d29947431d605cc12ae0e85012b7c49a1ebcbb1f04fcc3c68d590065dbda2462",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.15/minhas-notas-windows-1.3.15-instalador.exe",
+    "version": "1.3.15"
   }
 }
