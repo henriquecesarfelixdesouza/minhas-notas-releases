@@ -1,20 +1,20 @@
 {
   "android": {
-    "minVersion": "4.22",
-    "minVersionCode": 53,
-    "notes": "Adicionados atalhos de teclado para uso com teclado físico conectado.\nCorrigidos problemas de gravidade média identificados em verificação.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "f4ad9562a02de3a00a3a87574495f8c937c752dee5d57ec6e71827beaa10f755",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.22.apk",
-    "version": "4.22",
-    "versionCode": 53
+    "minVersion": "4.23",
+    "minVersionCode": 54,
+    "notes": "Corrigida a recuperação da chave local, com conferência do conteúdo protegido de todas as contas.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "23e34282adc7a9376a466bbadd0612812cc308ff82db8d0731254b347afcfdbf",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.23.apk",
+    "version": "4.23",
+    "versionCode": 54
   },
-  "signature": "8dv/XUXcLhsLWud6V8053KZxbkN6ueIRT26qBNEDjN78WtgCh/4fe7+rLnk+eZkPqA+JPtNNKO+YzJOER6GzCg==",
+  "signature": "mFE7GVDTOjIHB+s9kVH2K7dIGp1RV1FW3yDLUI1yc4PwJHkSJu9brN+RYo1P80+cK37csTGIkVcK+ti3+PpuAQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "minVersion": "1.3.16",
-    "notes": "Corrigidos problemas de gravidade média identificados em verificação.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "79847fdb9b56c7f8d6ba6a7581c56e797d9e65decc836ff1c50bfbce83b7f838",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.16/minhas-notas-windows-1.3.16-instalador.exe",
-    "version": "1.3.16"
+    "minVersion": "1.3.17",
+    "notes": "Corrigida a troca de senha de nota protegida e reforçada a prévia de link.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "sha256": "38c8e4c7b40df3bbf44bbadb97c4bd00c8651970a61c5f67008b334a79b96fef",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.17/minhas-notas-windows-1.3.17-instalador.exe",
+    "version": "1.3.17"
   }
 }
