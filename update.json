@@ -1,20 +1,25 @@
 {
   "android": {
-    "minVersion": "4.23",
-    "minVersionCode": 54,
-    "notes": "Corrigida a recuperação da chave local, com conferência do conteúdo protegido de todas as contas.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "23e34282adc7a9376a466bbadd0612812cc308ff82db8d0731254b347afcfdbf",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.23.apk",
-    "version": "4.23",
-    "versionCode": 54
+    "minVersion": "4.24",
+    "minVersionCode": 55,
+    "notes": "Melhorias de estabilidade.",
+    "sha256": "fa43c98c313fe6fd43ddb6be9dbed7a7ee56aa4e225c34b00bdcb617f1af3e67",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.24.apk",
+    "version": "4.24",
+    "versionCode": 55
   },
-  "signature": "mFE7GVDTOjIHB+s9kVH2K7dIGp1RV1FW3yDLUI1yc4PwJHkSJu9brN+RYo1P80+cK37csTGIkVcK+ti3+PpuAQ==",
+  "announcement": {
+    "id": "natal-2026",
+    "text": "Feliz Natal! Gostaria de informar a todos que quem está utilizando o aplicativo, testando, ajudando a corrigir problemas e sugerindo ideias, terá acesso vitalício ao aplicativo no futuro, com acesso a todas as funções. Obrigado!"
+  },
+  "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
+  "signature": "/BQTCFnrrYhzrRC15soLwg5v+Ya2UuRh4d+qSTZkE0UDUERSFmmrr9Hs251SEjhy3p5CRJEfe1Cdq0SrGb7ODQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "minVersion": "1.3.17",
-    "notes": "Corrigida a troca de senha de nota protegida e reforçada a prévia de link.\nAtualização obrigatória para continuar usando o aplicativo.",
-    "sha256": "38c8e4c7b40df3bbf44bbadb97c4bd00c8651970a61c5f67008b334a79b96fef",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.17/minhas-notas-windows-1.3.17-instalador.exe",
-    "version": "1.3.17"
+    "minVersion": "1.3.18",
+    "notes": "Melhorias de estabilidade.",
+    "sha256": "7cc271b4f9fcd1bc2e6b387c3ce5fcb443f80eda2edf94adc30cc213b73d8d89",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.18/minhas-notas-windows-1.3.18-instalador.exe",
+    "version": "1.3.18"
   }
 }
