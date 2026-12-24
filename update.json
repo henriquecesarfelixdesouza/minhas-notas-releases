@@ -8,11 +8,11 @@
     "version": "4.22",
     "versionCode": 53
   },
-  "signature": "TALuLL7idaUyrrqhPt/bZNSJp1KFQMC2GsCWRlKX/BHV4EDup71E3xfrNs1ABUTcqxZPD3KmtTbtAyEDFh8NAw==",
+  "signature": "8dv/XUXcLhsLWud6V8053KZxbkN6ueIRT26qBNEDjN78WtgCh/4fe7+rLnk+eZkPqA+JPtNNKO+YzJOER6GzCg==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
     "minVersion": "1.3.16",
-    "notes": "Adicionados atalhos de teclado.\nCorrigidos problemas de gravidade média identificados em verificação.\nAtualização obrigatória para continuar usando o aplicativo.",
+    "notes": "Corrigidos problemas de gravidade média identificados em verificação.\nAtualização obrigatória para continuar usando o aplicativo.",
     "sha256": "79847fdb9b56c7f8d6ba6a7581c56e797d9e65decc836ff1c50bfbce83b7f838",
     "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.16/minhas-notas-windows-1.3.16-instalador.exe",
     "version": "1.3.16"
