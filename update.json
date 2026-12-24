@@ -12,6 +12,11 @@
     "id": "natal-2026",
     "text": "Feliz Natal! Gostaria de informar a todos que quem está utilizando o aplicativo, testando, ajudando a corrigir problemas e sugerindo ideias, terá acesso vitalício ao aplicativo no futuro, com acesso a todas as funções. Obrigado!"
   },
+  "announcementChannel": {
+    "publicKey": "lHMsusAf5r7LZ4SEUnOGuSdwqSsD3ivZ4/y7xRRjFmc=",
+    "url": "https://drive.google.com/uc?export=download&id=1i7jkNVMajN-BTXb8p525R6Xaw8XqqF9-"
+  },
+  "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
   "signature": "/BQTCFnrrYhzrRC15soLwg5v+Ya2UuRh4d+qSTZkE0UDUERSFmmrr9Hs251SEjhy3p5CRJEfe1Cdq0SrGb7ODQ==",
   "windows": {
