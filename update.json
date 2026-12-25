@@ -2,11 +2,11 @@
   "android": {
     "minVersion": "4.26",
     "minVersionCode": 57,
-    "notes": "Correção de bugs.",
-    "sha256": "cc9ffb69038d9d87239844bcf32870687040452ae9f040f5b081eff5909a69f5",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.26.apk",
-    "version": "4.26",
-    "versionCode": 57
+    "notes": "Adicionado o Modo simples, com opções menos usadas reunidas em Mais opções.",
+    "sha256": "af1140ef14dda3e86f24969b45ea16f77005ffd043841137150f443a5c03dd25",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.27.apk",
+    "version": "4.27",
+    "versionCode": 58
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 1,
-  "manifestSeqSignature": "uANPKm+QpYC9kmBWmu2QopvBDLICCsmt0LIrPtgTrX/YoJ9S0uzD+t8xJPklzNC+EXKL5OtB3A4MYY62cI/5Ag==",
-  "signature": "pIP0OafyccUuS+FlhAqIEMoz4ER8jURQPoAT1Xx/TG9jdVpbmPfCd5vBZxvJlPnixDkl6y6qdlnXQQCdQxc+BQ==",
+  "manifestSeq": 2,
+  "manifestSeqSignature": "sCEUugUVuvO1gVJ37aGpR5F9MfXURPwlQMBN6rnLhvAk5BBHLQ9O5sCgPIrqW+btjNxTXBwWhuKDtDU0Awf7Bg==",
+  "signature": "BPxPmNH1sft3RCzTU4YcsNGaeZ55k80WepeycF/kLp/77lO+j4L2Cglp0bQoWj6zqllCFiNCt0qd5eV2FE44Cw==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
     "minVersion": "1.3.20",
-    "notes": "Correção de bugs.",
-    "sha256": "b775cba1f9693e7fed85fff43ac604935b5ba4703bbaa3bf929c3429d47e826f",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.20/minhas-notas-windows-1.3.20-instalador.exe",
-    "version": "1.3.20"
+    "notes": "Adicionado o Modo simples, com opções menos usadas reunidas em Mais opções.",
+    "sha256": "dcc0d63f7b6703216bbdd5b6bff3360aa712d02a2e94611140b28876b6c7f72b",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.21/minhas-notas-windows-1.3.21-instalador.exe",
+    "version": "1.3.21"
   }
 }
