@@ -1,12 +1,12 @@
 {
   "android": {
-    "minVersion": "4.24",
-    "minVersionCode": 55,
-    "notes": "Melhorias de estabilidade.",
-    "sha256": "fa43c98c313fe6fd43ddb6be9dbed7a7ee56aa4e225c34b00bdcb617f1af3e67",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.24.apk",
-    "version": "4.24",
-    "versionCode": 55
+    "minVersion": "4.26",
+    "minVersionCode": 57,
+    "notes": "Correção de bugs.",
+    "sha256": "cc9ffb69038d9d87239844bcf32870687040452ae9f040f5b081eff5909a69f5",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.26.apk",
+    "version": "4.26",
+    "versionCode": 57
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,13 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "signature": "/BQTCFnrrYhzrRC15soLwg5v+Ya2UuRh4d+qSTZkE0UDUERSFmmrr9Hs251SEjhy3p5CRJEfe1Cdq0SrGb7ODQ==",
+  "manifestSeq": 1,
+  "manifestSeqSignature": "uANPKm+QpYC9kmBWmu2QopvBDLICCsmt0LIrPtgTrX/YoJ9S0uzD+t8xJPklzNC+EXKL5OtB3A4MYY62cI/5Ag==",
+  "signature": "pIP0OafyccUuS+FlhAqIEMoz4ER8jURQPoAT1Xx/TG9jdVpbmPfCd5vBZxvJlPnixDkl6y6qdlnXQQCdQxc+BQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "minVersion": "1.3.18",
-    "notes": "Melhorias de estabilidade.",
-    "sha256": "7cc271b4f9fcd1bc2e6b387c3ce5fcb443f80eda2edf94adc30cc213b73d8d89",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.18/minhas-notas-windows-1.3.18-instalador.exe",
-    "version": "1.3.18"
+    "minVersion": "1.3.20",
+    "notes": "Correção de bugs.",
+    "sha256": "b775cba1f9693e7fed85fff43ac604935b5ba4703bbaa3bf929c3429d47e826f",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.20/minhas-notas-windows-1.3.20-instalador.exe",
+    "version": "1.3.20"
   }
 }
