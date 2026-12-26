@@ -2,11 +2,11 @@
   "android": {
     "minVersion": "4.34",
     "minVersionCode": 65,
-    "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "a3089d34a8f0aaa0ab7c5de9937bdb59ffa34a986ff4a203de32a759983b51f6",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.34.apk",
-    "version": "4.34",
-    "versionCode": 65
+    "notes": "Corrigida a abertura no tema escuro. Corrigida a repetição de avisos já lidos.",
+    "sha256": "8abba6cdacdfc6ecda9d08f602c9b013720a10492a3307d9f106ac47e8a1b401",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.35.apk",
+    "version": "4.35",
+    "versionCode": 66
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 9,
-  "manifestSeqSignature": "0ifIFrz0Gj53rjvTjK9YhbiHaBMdKIkAYl6FXfJ9n1XjFnk1mdutbaCjCbzmTEIApFEQsNbr5I2fhmMDF7zDAQ==",
-  "signature": "uAECkF73M3fR+Iiemh6AAidEwWaLp62ylQDhZZr5S2LKdVTgIf1ivTMoPpHA2ZXqP81iM7GEMxvpLOJoJSLiCQ==",
+  "manifestSeq": 10,
+  "manifestSeqSignature": "VaAWyaeUff3oQnj5C/cuDg5RIvSQPfI+s1l4fpDYuxwTY0GLec99Weljzk1Ev45RMmqjlagbQQm80e9/1XmEBg==",
+  "signature": "eDWYlqhKNMUtCr9ISJdNN66xqCzApsaNAJ7tqtQaQtVogH/gJcaTl2Io6sloQr3XvdN3ZV1TWL8wGrs5y0KiDQ==",
   "windows": {
-    "manualUrl": "https://drive.google.com/file/d/1s3sYxUkTeu-VMASQQQJ0AhZVrH1PNN9T/view?usp=drivesdk",
+    "manualUrl": "https://drive.google.com/file/d/12tD63V32y4RbqmT3ryDRTFLn7n-ci2zr/view?usp=drivesdk",
     "minVersion": "1.3.28",
-    "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "f1b711abfd55ca1bb00300e2b9d06766dceaf4e2dbb03e004f4e7dbaffb539a6",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.28/minhas-notas-windows-1.3.28-instalador.exe",
-    "version": "1.3.28"
+    "notes": "Corrigida a abertura no tema escuro. Corrigida a repetição de avisos já lidos.",
+    "sha256": "9be2682d077e71d32436c5e1994cdfa6b53c31cf2f54461829c6a80e66e03877",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.29/minhas-notas-windows-1.3.29-instalador.exe",
+    "version": "1.3.29"
   }
 }
