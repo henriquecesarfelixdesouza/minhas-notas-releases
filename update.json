@@ -1,12 +1,12 @@
 {
   "android": {
-    "minVersion": "4.31",
-    "minVersionCode": 62,
-    "notes": "Adicionada anotação em PDF. Adicionada busca de texto dentro de fotos. Adicionada opção de esvaziar a lixeira automaticamente após 30 dias. Adicionado atalho.",
-    "sha256": "aac419f3a055cb49240ca2e5b2f1879135d16c75a8850894a9da0ae1a347d00d",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.33.apk",
-    "version": "4.33",
-    "versionCode": 64
+    "minVersion": "4.34",
+    "minVersionCode": 65,
+    "notes": "Correção de bugs e melhorias de estabilidade.",
+    "sha256": "a3089d34a8f0aaa0ab7c5de9937bdb59ffa34a986ff4a203de32a759983b51f6",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.34.apk",
+    "version": "4.34",
+    "versionCode": 65
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 8,
-  "manifestSeqSignature": "qC1z+jaoDUeeZPKH6CeEhi3avl7w6n1mbTPCIn8VzWNfoFuZLvsl7iwpgZbkDzrK1OKAq69+luUSxSa4Iv8MAw==",
-  "signature": "jnSRot2Nr+0dOlRWwvAgYpY+ZKONZB8rnfcXpQZR+Z1FEiUCTVhn/ZDZqyjjKNkjeReYvptsE1LyMn04vx8sAQ==",
+  "manifestSeq": 9,
+  "manifestSeqSignature": "0ifIFrz0Gj53rjvTjK9YhbiHaBMdKIkAYl6FXfJ9n1XjFnk1mdutbaCjCbzmTEIApFEQsNbr5I2fhmMDF7zDAQ==",
+  "signature": "uAECkF73M3fR+Iiemh6AAidEwWaLp62ylQDhZZr5S2LKdVTgIf1ivTMoPpHA2ZXqP81iM7GEMxvpLOJoJSLiCQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1s3sYxUkTeu-VMASQQQJ0AhZVrH1PNN9T/view?usp=drivesdk",
-    "minVersion": "1.3.25",
-    "notes": "Adicionada anotação em PDF. Adicionada busca de texto dentro de fotos. Adicionada opção de esvaziar a lixeira automaticamente após 30 dias. Adicionado atalho.",
-    "sha256": "14a68a70ac974e03d285a3bd01670dcfd4ef16f20d8cd94d598128d78a629fe2",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.27/minhas-notas-windows-1.3.27-instalador.exe",
-    "version": "1.3.27"
+    "minVersion": "1.3.28",
+    "notes": "Correção de bugs e melhorias de estabilidade.",
+    "sha256": "f1b711abfd55ca1bb00300e2b9d06766dceaf4e2dbb03e004f4e7dbaffb539a6",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.28/minhas-notas-windows-1.3.28-instalador.exe",
+    "version": "1.3.28"
   }
 }
