@@ -2,11 +2,11 @@
   "android": {
     "minVersion": "4.26",
     "minVersionCode": 57,
-    "notes": "Correção de bugs e identidade visuais.",
-    "sha256": "12c1b8086e2caa39bff682dca2f69f2e1b1341e722dc4b466ba3600adafe5d3f",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.29.apk",
-    "version": "4.29",
-    "versionCode": 60
+    "notes": "Adicionada a opção de compartilhar o lembrete com todos os participantes da nota.",
+    "sha256": "2a008d723484cfa651b2c831e434532737dcfb68b4e418d0501d817e6b1aa808",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.30.apk",
+    "version": "4.30",
+    "versionCode": 61
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 4,
-  "manifestSeqSignature": "C/n6LtBalgICgetGCJqwGNbhEbiRrsKb7FsY0nNTWXoBXQM6mwOnXsAxtoBYF9HshBPM2N58EoQ0QMue9ZRdAg==",
-  "signature": "qYrl8b/mq7G2HiiUszDnG5UhNOboKT8HAAJgd/jZv+pCcZn7AbUnVU2Z6q83fXBmmdQAxRZgHkvdUct2oJEWAA==",
+  "manifestSeq": 5,
+  "manifestSeqSignature": "yqdxk9custw9CUsaHMEWq6AXY2sDDJMVkU6hlWXHPHouZEgUscnW5hHc8xXHuk94nI4PJL+iitZ1e4XP3vEGDw==",
+  "signature": "lETb6iHh7fwUtglrv8UdBpsYMy9No4P2ZtJTwYqmXQxT3xuzGCj01YOIv4cmWynRfPmR2GQ/zxNM8iuXT+SvBQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
     "minVersion": "1.3.20",
-    "notes": "Correção de bugs e identidade visuais.",
-    "sha256": "978367c1ff49babc6d8efed41afc658da97d1dd967621d4c104021d01e5531bd",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.23/minhas-notas-windows-1.3.23-instalador.exe",
-    "version": "1.3.23"
+    "notes": "Adicionada a opção de compartilhar o lembrete com todos os participantes da nota.",
+    "sha256": "b73ab278d4ada69b5f2b59788445102e920c5d58bec54b3ab9b9fa48d581a16e",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.24/minhas-notas-windows-1.3.24-instalador.exe",
+    "version": "1.3.24"
   }
 }
