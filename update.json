@@ -1,12 +1,12 @@
 {
   "android": {
-    "minVersion": "4.26",
-    "minVersionCode": 57,
-    "notes": "Adicionada a opção de compartilhar o lembrete com todos os participantes da nota.",
-    "sha256": "2a008d723484cfa651b2c831e434532737dcfb68b4e418d0501d817e6b1aa808",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.30.apk",
-    "version": "4.30",
-    "versionCode": 61
+    "minVersion": "4.31",
+    "minVersionCode": 62,
+    "notes": "Corrigidos problemas de sincronização, lembretes compartilhados e Modo simples.",
+    "sha256": "a7faae43c19f6324ef8a9da4e5caa3f213af673d4d0acd71f115ac2c548b01dc",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.31.apk",
+    "version": "4.31",
+    "versionCode": 62
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 5,
-  "manifestSeqSignature": "yqdxk9custw9CUsaHMEWq6AXY2sDDJMVkU6hlWXHPHouZEgUscnW5hHc8xXHuk94nI4PJL+iitZ1e4XP3vEGDw==",
-  "signature": "lETb6iHh7fwUtglrv8UdBpsYMy9No4P2ZtJTwYqmXQxT3xuzGCj01YOIv4cmWynRfPmR2GQ/zxNM8iuXT+SvBQ==",
+  "manifestSeq": 6,
+  "manifestSeqSignature": "jSZeNq6quvWJkrjK6ROPE28s4BhQ+jVe0gPA2X6RTUUeR1o/sJxe2zvtXRI7RQ3PzzNt+bDYQyCYz2qkNMMJDw==",
+  "signature": "3Tb2g4Kmhs3oqwp7cPcH84mzV79K2IUB5GbXgsRTAlk2DiheoG7c+Jsqvf7Il2TU5gRfAumKJWZN34mJ1o78CQ==",
   "windows": {
-    "manualUrl": "https://drive.google.com/file/d/1lhxH3y9C969ct1W1kUeXGlwP9G_4Oc3o/view?usp=drivesdk",
-    "minVersion": "1.3.20",
-    "notes": "Adicionada a opção de compartilhar o lembrete com todos os participantes da nota.",
-    "sha256": "b73ab278d4ada69b5f2b59788445102e920c5d58bec54b3ab9b9fa48d581a16e",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.24/minhas-notas-windows-1.3.24-instalador.exe",
-    "version": "1.3.24"
+    "manualUrl": "https://drive.google.com/file/d/1s3sYxUkTeu-VMASQQQJ0AhZVrH1PNN9T/view?usp=drivesdk",
+    "minVersion": "1.3.25",
+    "notes": "Corrigidos problemas de sincronização, lembretes compartilhados e Modo simples.",
+    "sha256": "5fcb602132dcfcb3c499f490bd5db486253168ab617a0f5124505bd4fcb3da4c",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.25/minhas-notas-windows-1.3.25-instalador.exe",
+    "version": "1.3.25"
   }
 }
