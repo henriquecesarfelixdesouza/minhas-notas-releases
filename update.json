@@ -18,15 +18,15 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 15,
-  "manifestSeqSignature": "52sSSirCV4jBhCDwgj1XFiZShZi1W9jFRu5ihDXRfU+MdWp156g+nG9SIjuz4OIHZEjZoO2fCz6fgJCH4hjcBQ==",
-  "signature": "Ky9j2Idg9L/P0zUrdi/QZxy6CFbvMdObl+sVRx/Y9ieZNwgkGO3SSwDWZCkDjZ/R42G0DQ5SJxMQc7WeD7DGBg==",
+  "manifestSeq": 16,
+  "manifestSeqSignature": "hRtpvM6kctm5NVzyeUMxetKAooF/hSHKOjDRBkJi6tIOr5BP0sSrqm8pLY0VFk0Yq4sYNx9gqbn+7XI9CY3lDA==",
+  "signature": "4dCamp8e8ujHhfvRKR3ovz4PfgaULtxa5gXgygxG/BVWDDTsS2Bxy/j/Xbj3mKRZCTlqpWT/QQztjSD+3U0qAA==",
   "windows": {
-    "manualUrl": "https://drive.google.com/file/d/1b5fQXjh-XqrWM7_nVoBP5_pGNAdWdM8O/view?usp=drivesdk",
+    "manualUrl": "https://drive.google.com/file/d/1cD_C3FvVqZNH7tHfZ5V-yR8lyknuozcO/view?usp=drivesdk",
     "minVersion": "1.3.34",
-    "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "addc271736dda13d12427f6e71ef5b430d724c01792aa6be920301415b8150fb",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.34/minhas-notas-windows-1.3.34-instalador.exe",
-    "version": "1.3.34"
+    "notes": "Corrigido o flash de cor ao abrir o aplicativo.",
+    "sha256": "3f80d6fc309630da64490bfb2e7a2228fa5f862a003f235d50dc56dc3c66718a",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.35/minhas-notas-windows-1.3.35-instalador.exe",
+    "version": "1.3.35"
   }
 }
