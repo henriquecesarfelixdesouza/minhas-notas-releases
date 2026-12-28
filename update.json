@@ -2,11 +2,11 @@
   "android": {
     "minVersion": "4.40",
     "minVersionCode": 71,
-    "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "f4c30451780628b7bf9c55c8cdfd051631fda580136c8133d13a5d16c7c782c8",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.40.apk",
-    "version": "4.40",
-    "versionCode": 71
+    "notes": "Corrigido o flash de cor ao abrir o aplicativo.",
+    "sha256": "06dc9486b35ede390d18129e42b2b4a56f9a05807068f6eaab2491a4617644a7",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.41.apk",
+    "version": "4.41",
+    "versionCode": 72
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,9 +18,9 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 17,
-  "manifestSeqSignature": "sinlUAbLvmeHAK9cto5ihE1caccs99cc8WNJAs1D2DYXpXJ9n+xXZT9SV041FqMa3opOQNttVVAomCbXx+6rAg==",
-  "signature": "/MW4XJflHiQIXaim8rl5+2lnSvxlqJdQK4B+NLsFGR/TRUGL8SNT64aZYaKMTny5n6oLpF1ER4dPvIqOtH41Cw==",
+  "manifestSeq": 18,
+  "manifestSeqSignature": "r/3T1NM3j+o3arYZyTIQ0Eaztqx9cOCa4AB5IJDZ/pIjCOULTbOOc3QmKEVfvL43ywfRx0sAUHSwc0M1xBH5Ag==",
+  "signature": "8w7YE+l3vop6QXZHrkU/hFvfEQbz1bqQL2Bpq3tSaOJzrUX8V5jy2xzNT+Ltv7EonlxIUeRTVcRkXJyVruSWBA==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/1cD_C3FvVqZNH7tHfZ5V-yR8lyknuozcO/view?usp=drivesdk",
     "minVersion": "1.3.36",
