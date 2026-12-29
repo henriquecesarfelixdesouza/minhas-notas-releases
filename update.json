@@ -1,12 +1,12 @@
 {
   "android": {
-    "minVersion": "4.42",
-    "minVersionCode": 73,
-    "notes": "Permissões reunidas em tela própria dentro de Configurações.",
-    "sha256": "1d20a3f7203d5a18ac052823eeb23267a85f53bb2b71e89d47b87d7184f7c18c",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.43.apk",
-    "version": "4.43",
-    "versionCode": 74
+    "minVersion": "4.44",
+    "minVersionCode": 75,
+    "notes": "Correção de bugs e melhorias de estabilidade.",
+    "sha256": "5fc887b7b9d1cf6f29590ba5214cc7c9a3c09c0fd7cf179e0c40a547e1948122",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.44.apk",
+    "version": "4.44",
+    "versionCode": 75
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,16 +18,16 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 21,
-  "manifestSeqSignature": "s0Hn5zD3XFFnYUckT/XHhZFXlUDttF9LLRWv/xBGb1NeW3yr6krrbmK9l3Ke89MTdNw9vRGraqQ648kApG2xAg==",
-  "manifestSeqV2Signature": "X99DSaquV/wsVgRTSRwYK9E3XlvqQFEel+nU8/d+n2WbAHvjx+Lru/XhpFh+tL8UD4mufkmSLH3Byn69LafHBA==",
-  "signature": "au0nSkEc4fK/XCYCebFykEyvRuVjQLAu8f6z1ZKnwpBN+xEuj0MlfdM9hhDiwh79QfX+uOgUfmqb9KKmRzPhAw==",
+  "manifestSeq": 22,
+  "manifestSeqSignature": "n0qR7CkhRE7UlNwcur5d7L2FBeNW1iHHVtf6TTYyW0dEll2xVt9xgQfNRhEdJLTfXIvNgHdBtq1ImXD2u45VCQ==",
+  "manifestSeqV2Signature": "Wb73MwmiRg6jhcB6SfySDq4IBaQJ0EBHHYFYzNplOFhCc9vlqknMSx3n+r9jlegnTsgGBjj4QhF0BJDkdnOCAg==",
+  "signature": "rdOQvekf7g3+oly6e7OeGXIEoHLV1EiTdAXbpZYWi3QWd2L4sDMcSiw7sMRRrt2UgGZSuyjXbvWufOyeyuICBQ==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/12TjZ6jTaDRvpkbMboQbYQwJAPOyN8uuv/view?usp=drivesdk",
-    "minVersion": "1.3.37",
-    "notes": "Permissões reunidas em tela própria dentro de Configurações.",
-    "sha256": "8f12da823f545f2ba0eaae8a73fcb3a2d9fdaddd77c2185e29236e1f95a25ea2",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.38/minhas-notas-windows-1.3.38-instalador.exe",
-    "version": "1.3.38"
+    "minVersion": "1.3.39",
+    "notes": "Correção de bugs e melhorias de estabilidade.",
+    "sha256": "08fd679dc97392feebb8525560524eb1608b23055b826c743b52b06b29303597",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.39/minhas-notas-windows-1.3.39-instalador.exe",
+    "version": "1.3.39"
   }
 }
