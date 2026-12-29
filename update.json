@@ -1,12 +1,12 @@
 {
   "android": {
-    "minVersion": "4.40",
-    "minVersionCode": 71,
-    "notes": "Corrigido o flash de cor ao abrir o aplicativo.",
-    "sha256": "06dc9486b35ede390d18129e42b2b4a56f9a05807068f6eaab2491a4617644a7",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.41.apk",
-    "version": "4.41",
-    "versionCode": 72
+    "minVersion": "4.42",
+    "minVersionCode": 73,
+    "notes": "Correção de bugs e melhorias de estabilidade.",
+    "sha256": "3899d7caf5efe451929bc2a7cf375233e314752e95f7febcd5c8ec52eccb6014",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.42.apk",
+    "version": "4.42",
+    "versionCode": 73
   },
   "announcement": {
     "id": "natal-2026",
@@ -18,16 +18,16 @@
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
   "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 19,
-  "manifestSeqSignature": "5Ot7Gb0yr4phU5GH/q3wz8hf1JlOBMB0bRjaLgCAEt88sZXOIn71/0pPG01ajQBEAsiKi0ABzYFu4Q2E697SDQ==",
-  "manifestSeqV2Signature": "guDzWC1+4vGGqSLP9hdltmlvJf1jptXPK+cAHfIZ/ZwsVXtv9F9nKnrRqKWuTbzHtpzrZr48omN6NP5ILwiYCw==",
-  "signature": "8w7YE+l3vop6QXZHrkU/hFvfEQbz1bqQL2Bpq3tSaOJzrUX8V5jy2xzNT+Ltv7EonlxIUeRTVcRkXJyVruSWBA==",
+  "manifestSeq": 20,
+  "manifestSeqSignature": "jZtH0c+UUHDv1TeIKGS/3kKR8jXlRnpNIkn1S4g3QJeRZyqjiozoT3QXxNJVdFe5dmAohDXq8g2e0eZJVGCHBQ==",
+  "manifestSeqV2Signature": "lPu74hAD/WtuenOqqyszdeQGKUjr6vrz21N8OwHjpy8GLQCVFF2IWJFWquoovbndtBKID6ctA/RcSSKXPTvGDQ==",
+  "signature": "DvwFp8Og+BzqIMpMfow1pZ3DVJY/4qJ/v5KVItUC+bfEJopuTvX76BYnEG1Iw1IOrF6hj12icIAKQWa1zbq7CA==",
   "windows": {
-    "manualUrl": "https://drive.google.com/file/d/1cD_C3FvVqZNH7tHfZ5V-yR8lyknuozcO/view?usp=drivesdk",
-    "minVersion": "1.3.36",
+    "manualUrl": "https://drive.google.com/file/d/12TjZ6jTaDRvpkbMboQbYQwJAPOyN8uuv/view?usp=drivesdk",
+    "minVersion": "1.3.37",
     "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "d27c6f64689743e7116ed08fa3425b20189e2dbc79c138d8968b685d51c8a594",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.36/minhas-notas-windows-1.3.36-instalador.exe",
-    "version": "1.3.36"
+    "sha256": "c06b4a25d4c320b287097e31885332c0e1ff8480d634a77d5f2cc50605f3cda6",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.37/minhas-notas-windows-1.3.37-instalador.exe",
+    "version": "1.3.37"
   }
 }
