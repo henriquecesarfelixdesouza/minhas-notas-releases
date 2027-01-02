@@ -3,31 +3,26 @@
     "minVersion": "4.48",
     "minVersionCode": 79,
     "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "f7e11cdc0aa27e303527da602739c84fb83ef6f8ff707578c5edf746ada6f253",
-    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.48.apk",
-    "version": "4.48",
-    "versionCode": 79
-  },
-  "announcement": {
-    "id": "natal-2026",
-    "text": "Feliz Natal! Gostaria de informar a todos que quem está utilizando o aplicativo, testando, ajudando a corrigir problemas e sugerindo ideias, terá acesso vitalício ao aplicativo no futuro, com acesso a todas as funções. Obrigado!"
+    "sha256": "692e33a66167a721927a3be1fdf5d7a8e7ff95440528950d52426f03ed299ce9",
+    "url": "https://raw.githubusercontent.com/henriquecesarfelixdesouza/minhas-notas-releases/main/minhas-notas-4.49.apk",
+    "version": "4.49",
+    "versionCode": 80
   },
   "announcementChannel": {
     "publicKey": "lHMsusAf5r7LZ4SEUnOGuSdwqSsD3ivZ4/y7xRRjFmc=",
     "url": "https://drive.google.com/uc?export=download&id=1i7jkNVMajN-BTXb8p525R6Xaw8XqqF9-"
   },
   "announcementChannelSignature": "CRgoXdxsXdsEToY+BR/uzadZhK/h2Wdl3i/t1a7QuiDoUrEip6day3CUuT2CCAnTRnsDnSqoWam7zP7nKSLTAw==",
-  "announcementSignature": "+7yPtcbfXIkKaZ/Wb0OdmAXSGJGwlzL9I3n9+eaNoA13hBCoUewulzoF0N9oyp3gfcpTO2fSHkWDumH0OyDlBg==",
-  "manifestSeq": 26,
-  "manifestSeqSignature": "bNecf4H+LBNAPyanFgJndbfvnuMv0U53wtcxn/I00+P6jYYyDsA1ibqrJ+dqPHzE0eWu5QigwZHTjBsoVrzGBQ==",
-  "manifestSeqV2Signature": "eIWpLxd2aUgjCyxcddUG4JbrZ95Qb2buevlku1SNI2Xkp5Hpisuir1JuojIauz6KxIiz7a07AGAs7ZC4zyRmCQ==",
-  "signature": "ypwFjqhIUB6QbtoEUUvqVb1FNBN4b1dfeg9FiP9Pl/Tjyq66O6BIhF8WRuActvRMxacuRIqh6MLoZrm1DpLSBA==",
+  "manifestSeq": 27,
+  "manifestSeqSignature": "PgvjvXCcOQL4Tvof4sg/noEQizaIq9AzgSOqoMPoUT4l7GGCIqIhFe1JjRoTLkMy5rYhCnFjtmYbblEjDKxaDg==",
+  "manifestSeqV2Signature": "7LnBlRrSg2ca8lm7REi7Z2vnkSOX2qKFw/VLrTz6IlS4lvRFaI0SIJxsK++ke3PXM+xx+VBHzpdIyAQ9LnBjDg==",
+  "signature": "dY4AcuCLT/L9jTYAIOsvumKMgAKc2DfMiOYycn8Imugkjo0I4P25mPtpg9xG9ywLOypXsdHu69DODmIXH3ALDw==",
   "windows": {
     "manualUrl": "https://drive.google.com/file/d/12TjZ6jTaDRvpkbMboQbYQwJAPOyN8uuv/view?usp=drivesdk",
     "minVersion": "1.3.43",
     "notes": "Correção de bugs e melhorias de estabilidade.",
-    "sha256": "6a6ad6cbbc0c3d4b84dad280e42ac463ffac90ee68ff14a9a0afe6d29040d8f5",
-    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.43/minhas-notas-windows-1.3.43-instalador.exe",
-    "version": "1.3.43"
+    "sha256": "99b702eca933951d1badcec8831b79212a8fd98a075f9ab8a8b6933bcdc2f991",
+    "url": "https://github.com/henriquecesarfelixdesouza/minhas-notas-releases/releases/download/v1.3.44/minhas-notas-windows-1.3.44-instalador.exe",
+    "version": "1.3.44"
   }
 }
